@@ -9,6 +9,8 @@ from pydantic import BaseModel, Field
 
 from mem0 import Memory
 
+import utils.transport
+import utils.session
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 
 # Load environment variables

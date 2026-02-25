@@ -41,6 +41,8 @@ from embedchain.vectordb.base import BaseVectorDB
 from embedchain.vectordb.chroma import ChromaDB
 from mem0 import Memory
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 
